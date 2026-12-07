@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>MS2130 采集卡选购对比</title>
+  <style>
+    :root {
+      --bg: #0f1115;
+      --card: #181c23;
+      --border: #2a303c;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --accent: #3b82f6;
+      --pdd: #e02e24;
+      --xy: #ffda00;
+      --xy-text: #111827;
+      --green: #10b981;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding: 20px 16px 40px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container { max-width: 520px; margin: 0 auto; }
+    header { margin-bottom: 20px; }
+    h1 { font-size: 22px; font-weight: 700; margin-bottom: 6px; }
+    .subtitle { font-size: 14px; color: var(--muted); }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+      margin-bottom: 16px;
+    }
+    .badge-row { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+    .badge {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+    .badge-xy { background: rgba(255, 218, 0, 0.15); color: var(--xy); }
+    .badge-pdd { background: rgba(224, 46, 36, 0.18); color: #ff6b63; }
+    .price { font-size: 26px; font-weight: 800; color: var(--green); }
+    .price small { font-size: 13px; font-weight: 500; color: var(--muted); margin-left: 4px; }
+    .title { font-size: 16px; font-weight: 600; margin-bottom: 10px; color: #fff; }
+    .specs { list-style: none; font-size: 13.5px; color: var(--muted); margin-bottom: 16px; }
+    .specs li { margin-bottom: 6px; padding-left: 14px; position: relative; }
+    .specs li::before { content: "•"; position: absolute; left: 0; color: var(--accent); }
+    .specs strong { color: var(--text); font-weight: 500; }
+    .btn {
+      display: block;
+      width: 100%;
+      text-align: center;
+      padding: 13px 16px;
+      border-radius: 12px;
+      font-size: 15px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: opacity 0.15s;
+    }
+    .btn:active { opacity: 0.8; }
+    .btn-xy { background: var(--xy); color: var(--xy-text); }
+    .btn-pdd { background: var(--pdd); color: #fff; }
+    .tip {
+      background: rgba(59, 130, 246, 0.1);
+      border: 1px solid rgba(59, 130, 246, 0.25);
+      border-radius: 12px;
+      padding: 14px;
+      font-size: 13px;
+      color: #cbd5e1;
+    }
+    .tip strong { color: #fff; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>MS2130 采集卡选购对比</h1>
+      <p class="subtitle">Windows 播放腾龙 (.tle) + Mac OBS 录制方案</p>
+    </header>
+
+    <div class="card">
+      <div class="badge-row">
+        <span class="badge badge-xy">闲鱼 · 全网最低价</span>
+        <span class="price">¥20.27<small>包邮</small></span>
+      </div>
+      <div class="title">USB3.0 视频采集卡 MS2130 芯片 1080P@60Hz</div>
+      <ul class="specs">
+        <li><strong>卖家</strong>：一帅¥（9年老卖家 · 卖出271件 · 100%好评）</li>
+        <li><strong>成色</strong>：二手/之前做游戏用，多个可选</li>
+        <li><strong>规格</strong>：MS2130 芯片，USB 3.0，4K30 输入 / 1080p60 采集</li>
+        <li><strong>HDMI 线</strong>：不含（需自备 1 根 HDMI 线）</li>
+      </ul>
+      <a class="btn btn-xy" href="https://www.goofish.com/item?id=1102531331224" target="_blank" rel="noopener">打开闲鱼商品页购买</a>
+    </div>
+
+    <div class="card">
+      <div class="badge-row">
+        <span class="badge badge-pdd">拼多多 · 全新三包</span>
+        <span class="price">¥22<small>券后 (带线 ¥35.8)</small></span>
+      </div>
+      <div class="title">4k30 1080p60hz usb3.0 HDMI采集卡 ms2130</div>
+      <ul class="specs">
+        <li><strong>店铺</strong>：相约2027（近131天100%好评 · 三包承诺）</li>
+        <li><strong>成色</strong>：全新</li>
+        <li><strong>规格</strong>：MS2130 芯片，USB 3.0，1080p60 采集</li>
+        <li><strong>HDMI 线</strong>：¥22 单卡不含线；选“1.5米HDMI线+采集卡”套装券后 ¥35.8</li>
+      </ul>
+      <a class="btn btn-pdd" href="https://mobile.yangkeduo.com/goods.html?goods_id=977544494829" target="_blank" rel="noopener">打开拼多多商品页购买</a>
+    </div>
+
+    <div class="tip">
+      <strong>接线提醒：</strong>如果手头没有多余的 HDMI 线，直接选拼多多 <strong>¥35.8 带 1.5米 HDMI 线</strong>的套装更省事；如果有现成 HDMI 线，闲鱼 <strong>¥20.27</strong> 或拼多多 <strong>¥22</strong> 都可以。
+    </div>
+  </div>
+</body>
+</html>
